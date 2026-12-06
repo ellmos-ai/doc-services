@@ -2,7 +2,7 @@
 THIRD-PARTY LICENSES & LEVEL 1 SBOM COMPANION — doc-services
 ================================================================================
 Stand: 2026-10-18
-Repository: ellmos-ai/doc-services
+Repository: open201miles/doc-services
 Version: 0.1.1 (Frozen per T-20260920-167562623)
 License: MIT
 Zero-Copyleft Guarantee: 100% Permissive (No AGPL, No GPL, No LGPL)

@@ -5,7 +5,7 @@
   "version": "0.1.1",
   "kind": "standalone-module",
   "visibility": "public",
-  "repository": "https://github.com/ellmos-ai/doc-services",
+  "repository": "https://github.com/open201miles/doc-services",
   "description": "Dokumentenextraktion nach Text/Markdown mit lernender Backend-Präferenz und ehrlichem Fallback, OCR ohne AGPL-Bindung und inhaltsbasierte Datenschutzprüfung vor Weitergabe an Dritte.",
 
   "origin": {

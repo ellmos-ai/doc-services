@@ -470,7 +470,7 @@ pip install -e ".[dev]"
 Kopiere diesen Prompt in deinen Coding-Agenten (Claude Code, Codex, Gemini CLI, Cursor), um `doc-services` lokal installieren und prüfen zu lassen:
 
 ```text
-Lies https://github.com/ellmos-ai/doc-services (README_de.md und llms.txt)
+Lies https://github.com/open201miles/doc-services (README_de.md und llms.txt)
 und installiere doc-services auf meinem System.
 1. Prüfe zuerst die Voraussetzungen (Python >= 3.10) und erkläre kurz, was installiert wird.
 2. Klone das Repo bzw. führe die empfohlene Installation (`pip install -e ".[all]"`) in einer isolierten Umgebung (.venv) aus, ohne fremde Projekte oder globale Systempakete ungefragt zu überschreiben.
@@ -524,8 +524,8 @@ if not sicher:
 
 `doc-services` wird von [`ellmos-ai`](https://github.com/ellmos-ai) im Rahmen des Dach-Ökosystems [`open-bricks`](https://github.com/open-bricks) gepflegt:
 
-- **`ellmos-ai/compare-race`:** Benchmarking-Plattform für parallele und sequentielle Modellvergleiche.
-- **`ellmos-ai/system-auditor`:** Systemzustandserfassung und Sechs-Achsen-Invariantenprüfung.
+- **`open201miles/compare-race`:** Benchmarking-Plattform für parallele und sequentielle Modellvergleiche.
+- **`open201miles/system-auditor`:** Systemzustandserfassung und Sechs-Achsen-Invariantenprüfung.
 - **`doc-bricks/llm-note`:** Lokale Desktop-Notizverwaltung und Dokumentensynthese.
 - **`assistassets-ai/PrivacyMailDesk`:** Lokaler, datenschutzkonformer E-Mail-Client.
 

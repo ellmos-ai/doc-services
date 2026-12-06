@@ -39,7 +39,7 @@
 If you discover a security vulnerability, privacy leak, or licence entanglement in `doc-services`:
 
 1. **Do not open a public issue.**
-2. Report the vulnerability privately via GitHub Security Advisories at [https://github.com/ellmos-ai/doc-services/security/advisories](https://github.com/ellmos-ai/doc-services/security/advisories) or directly by email to:
+2. Report the vulnerability privately via GitHub Security Advisories at [https://github.com/open201miles/doc-services/security/advisories](https://github.com/open201miles/doc-services/security/advisories) or directly by email to:
    - **`security@ellmos.ai`**
    - **`security@open-bricks.org`**
 3. Include detailed steps to reproduce, affected files or document types, and observed behavior.
