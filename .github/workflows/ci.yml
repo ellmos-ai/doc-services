@@ -36,7 +36,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          python -m pip install --upgrade pip
+          python -m pip install --upgrade pip "setuptools>=77.0.3" wheel
           python -m pip install -e ".[dev]"
 
       - name: Validate Python syntax (compileall)
@@ -57,7 +57,7 @@ jobs:
 
       - name: Verify external-CWD pytest zero-leak
         run: |
-          python -c "import os, pathlib, subprocess, sys, tempfile; repo = pathlib.Path.cwd(); tmp = pathlib.Path(tempfile.mkdtemp()); res = subprocess.run([sys.executable, '-m', 'pytest', str(repo / 'tests' / 'test_extract.py'), '-q'], cwd=tmp, check=True); assert not (tmp / '.pytest_temp').exists() and not (tmp / '.pytest_tmp').exists()"
+          python -c "import os, pathlib, subprocess, sys, tempfile; repo = pathlib.Path.cwd(); tmp = pathlib.Path(tempfile.mkdtemp()); res = subprocess.run([sys.executable, '-m', 'pytest', str(repo / 'tests' / 'test_privacy_und_config.py'), '-q'], cwd=tmp, check=True); assert not (tmp / '.pytest_temp').exists() and not (tmp / '.pytest_tmp').exists()"
 
       - name: Verify packaging metadata
         run: |
