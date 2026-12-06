@@ -3,10 +3,10 @@
 # doc-services
 
 [![Version](https://img.shields.io/badge/Version-0.1.1-blue.svg)](pyproject.toml)
-[![Geprüft: 2026-11-08](https://img.shields.io/badge/gepr%C3%BCft-2026--11--08-brightgreen.svg)](CHANGELOG.md)
+[![Geprüft: 2026-12-06](https://img.shields.io/badge/gepr%C3%BCft-2026--12--06-brightgreen.svg)](CHANGELOG.md)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
 [![CI](https://img.shields.io/badge/CI-passing-brightgreen.svg)](.github/workflows/ci.yml)
-[![Tests](https://img.shields.io/badge/Tests-88%20bestanden%20%7C%20100%25-brightgreen.svg)](tests/)
+[![Tests](https://img.shields.io/badge/Tests-92%20bestanden%20%7C%20100%25-brightgreen.svg)](tests/)
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](pyproject.toml)
 [![Plattform](https://img.shields.io/badge/Plattform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](pyproject.toml)
 [![Typisierung: py.typed](https://img.shields.io/badge/Typisierung-py.typed-blue.svg)](doc_services/py.typed)
@@ -17,7 +17,7 @@
 [![Sicherheits-SLA](https://img.shields.io/badge/Sicherheits--SLA-48h%20SLA%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
 [![Drittanbieter: Geprüft](https://img.shields.io/badge/Drittanbieter-gepr%C3%BCft%20%7C%20100%25%20permissiv-green.svg)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM](https://img.shields.io/badge/SBOM-Level%201%20(Plain%20Text)-blue.svg)](THIRD_PARTY_LICENSES.txt)
-[![Marketing-Log](https://img.shields.io/badge/Marketing-aktiv%20%7C%20protokolliert-orange.svg)](MARKETING-LOG.txt)
+[![Verhaltenskodex](https://img.shields.io/badge/Verhaltenskodex-Contributor%20Covenant-blue.svg)](CODE_OF_CONDUCT.md)
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-green.svg)](LICENSE)
 [![Organisation: ellmos-ai](https://img.shields.io/badge/Organisation-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
 [![Dach: open-bricks](https://img.shields.io/badge/Dach-open--bricks-indigo.svg)](https://github.com/open-bricks)
@@ -25,7 +25,7 @@
 
 > **Dokumentenextraktion, OCR und Datenschutzprüfung — BACH-unabhängig, permissiv lizenziert, mit lernender Backend-Präferenz.**
 
-[English version](README.md) · Deutsch · [Sicherheitsrichtlinie](SECURITY.md) · [LLM-Kontextindex](llms.txt) · [Changelog](CHANGELOG.md) · [Marketing-Log](MARKETING-LOG.txt)
+[English version](README.md) · Deutsch · [Sicherheitsrichtlinie](SECURITY.md) · [Verhaltenskodex](CODE_OF_CONDUCT.md) · [LLM-Kontextindex](llms.txt) · [Changelog](CHANGELOG.md)
 
 ---
 
@@ -573,9 +573,9 @@ git diff --check
 ```
 
 ### GitHub Actions Matrix
-- **Betriebssysteme:** Ubuntu Latest, Windows Latest
+- **Betriebssysteme:** Ubuntu Latest, Windows Latest, macOS Latest
 - **Python-Versionen:** 3.10, 3.11, 3.12, 3.13
-- **Schutz:** Harte Timeouts (`timeout-minutes: 15`) und Concurrency-Abbrüche.
+- **Schutz:** Harte Timeouts (`timeout-minutes: 15`), Concurrency-Abbrüche, externe CWD-Pytest-Prüfung ohne Temp-Leak und Paket-Dry-Run.
 
 ---
 

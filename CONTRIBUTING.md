@@ -26,7 +26,7 @@ Contributions must preserve the repository's core runtime invariants:
 
 ### 2. Development Workflow (Plan D)
 
-- **Source of Truth:** Code is developed, tested, and committed in local Git clones (`C:\_Local_DEV\repos\doc-services`) and pushed to GitHub `origin/main`.
+- **Source of Truth:** Code is developed, tested, and committed in local Git clones (`<LOCAL_DEV_REPOS>/doc-services`) and pushed via dedicated branch + Pull Request to `origin/main`.
 - **Pre-Commit Quality Gates:**
   ```bash
   # 1. Run all tests (must be 100% green)
@@ -70,7 +70,7 @@ Jeder Beitrag muss die folgenden Laufzeit- und Governance-Invarianten zwingend e
 
 ### 2. Lokaler Entwicklungsablauf (Plan D)
 
-- **Kanonischer Arbeitsort:** Entwicklung, Tests und Commits erfolgen im lokalen Git-Klon (`C:\_Local_DEV\repos\doc-services`) und werden nach `origin/main` gepusht.
+- **Kanonischer Arbeitsort:** Entwicklung, Tests und Commits erfolgen im lokalen Git-Klon (`<LOCAL_DEV_REPOS>/doc-services`) und werden über einen dedizierten Branch + Pull Request nach `origin/main` eingereicht.
 - **Qualitätsprüfungen vor dem Commit:**
   ```bash
   python -m pytest -ra -v

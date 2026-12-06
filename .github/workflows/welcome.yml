@@ -19,7 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/first-interaction@v3
+      - name: Skip automated bot accounts
+        if: ${{ !endsWith(github.event.issue.user.login, '[bot]') && !endsWith(github.event.pull_request.user.login, '[bot]') }}
+        uses: actions/first-interaction@v3
         with:
           repo_token: ${{ secrets.GITHUB_TOKEN }}
           issue_message: |

@@ -5,6 +5,7 @@ on:
     branches: [main, master]
   pull_request:
     branches: [main, master]
+  workflow_dispatch:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -42,6 +43,10 @@ jobs:
         run: |
           python -m compileall -q doc_services tests docs
 
+      - name: Check whitespace and conflict markers
+        run: |
+          git diff --check
+
       - name: Lint with Ruff
         run: |
           python -m ruff check .
@@ -49,3 +54,12 @@ jobs:
       - name: Run test suite
         run: |
           python -m pytest -ra -v
+
+      - name: Verify external-CWD pytest zero-leak
+        run: |
+          python -c "import os, pathlib, subprocess, sys, tempfile; repo = pathlib.Path.cwd(); tmp = pathlib.Path(tempfile.mkdtemp()); res = subprocess.run([sys.executable, '-m', 'pytest', str(repo / 'tests' / 'test_extract.py'), '-q'], cwd=tmp, check=True); assert not (tmp / '.pytest_temp').exists() and not (tmp / '.pytest_tmp').exists()"
+
+      - name: Verify packaging metadata
+        run: |
+          python -m pip check
+          python -m pip install --no-deps --no-build-isolation --dry-run .

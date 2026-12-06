@@ -1,0 +1,29 @@
+include LICENSE
+include NOTICE
+include PUBLIC.txt
+include README.md
+include README_de.md
+include CONTRIBUTING.md
+include CODE_OF_CONDUCT.md
+include SECURITY.md
+include CHANGELOG.md
+include THIRD_PARTY_LICENSES.md
+include THIRD_PARTY_LICENSES.txt
+include llms.txt
+include profil.json
+include pyproject.toml
+include conftest.py
+include doc_services/py.typed
+recursive-include tests *.py
+recursive-include docs *.py
+exclude MARKETING-LOG.txt
+exclude *.db
+exclude *.sqlite
+exclude *.sqlite3
+prune .pytest_temp
+prune .pytest_tmp
+prune .pytest_cache
+prune .ruff_cache
+prune __pycache__
+prune build
+prune dist

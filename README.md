@@ -3,10 +3,10 @@
 # doc-services
 
 [![Version](https://img.shields.io/badge/version-0.1.1-blue.svg)](pyproject.toml)
-[![Verified: 2026-11-08](https://img.shields.io/badge/verified-2026--11--08-brightgreen.svg)](CHANGELOG.md)
+[![Verified: 2026-12-06](https://img.shields.io/badge/verified-2026--12--06-brightgreen.svg)](CHANGELOG.md)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
 [![CI](https://img.shields.io/badge/CI-passing-brightgreen.svg)](.github/workflows/ci.yml)
-[![Tests](https://img.shields.io/badge/tests-88%20passed%20%7C%20100%25-brightgreen.svg)](tests/)
+[![Tests](https://img.shields.io/badge/tests-92%20passed%20%7C%20100%25-brightgreen.svg)](tests/)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](pyproject.toml)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](pyproject.toml)
 [![Type Checking: py.typed](https://img.shields.io/badge/typing-py.typed-blue.svg)](doc_services/py.typed)
@@ -17,7 +17,7 @@
 [![Security SLA](https://img.shields.io/badge/security-48h%20SLA%20%7C%205d%20triage-blue.svg)](SECURITY.md)
 [![Third-Party: Audited](https://img.shields.io/badge/third--party-audited%20%7C%20100%25%20permissive-green.svg)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM](https://img.shields.io/badge/SBOM-Level%201%20(Plain%20Text)-blue.svg)](THIRD_PARTY_LICENSES.txt)
-[![Marketing Log](https://img.shields.io/badge/marketing-active%20%7C%20logged-orange.svg)](MARKETING-LOG.txt)
+[![Code of Conduct](https://img.shields.io/badge/Code%20of%20Conduct-Contributor%20Covenant-blue.svg)](CODE_OF_CONDUCT.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Organization: ellmos-ai](https://img.shields.io/badge/org-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
 [![Umbrella: open-bricks](https://img.shields.io/badge/umbrella-open--bricks-indigo.svg)](https://github.com/open-bricks)
@@ -25,7 +25,7 @@
 
 > **Document extraction, OCR and privacy screening — BACH-independent, permissively licensed, with a learning backend preference.**
 
-English · [Deutsche Fassung](README_de.md) · [Security Policy](SECURITY.md) · [LLM Context Index](llms.txt) · [Changelog](CHANGELOG.md) · [Marketing Log](MARKETING-LOG.txt)
+English · [Deutsche Fassung](README_de.md) · [Security Policy](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [LLM Context Index](llms.txt) · [Changelog](CHANGELOG.md)
 
 ---
 
@@ -574,9 +574,9 @@ git diff --check
 ```
 
 ### GitHub Actions Matrix
-- **Operating Systems:** Ubuntu Latest, Windows Latest
+- **Operating Systems:** Ubuntu Latest, Windows Latest, macOS Latest
 - **Python Versions:** 3.10, 3.11, 3.12, 3.13
-- **Guards:** Hardened timeouts (`timeout-minutes: 15`) and concurrency cancellation.
+- **Guards:** Hardened timeouts (`timeout-minutes: 15`), concurrency cancellation, external-CWD pytest zero-leak verification, and packaging dry-run.
 
 ---
 
