@@ -1,5 +1,5 @@
 # MARKETING-LOG — doc-services (Document Extraction, OCR & Privacy Gate)
-# Stand: 2026-10-18 | Repository: ellmos-ai/doc-services | Lizenz: MIT | Version: 0.1.1 (Frozen per T-20260920-167562623)
+# Stand: 2026-10-18 | Repository: open201miles/doc-services | Lizenz: MIT | Version: 0.1.1 (Frozen per T-20260920-167562623)
 
 ## 1. Positionierung & Kernnutzen (Value Proposition)
 
@@ -83,7 +83,7 @@ Agenten und LLMs müssen Dokumente (PDF, DOCX, XLSX, PPTX, Bilder) lesen können
 ## 6. MARKETING & DISCOVERABILITY PARITY UPGRADE (PFAD B)
 
 **Date:** 2026-10-18 | **Status:** SUCCESS | **Frozen per T-20260920-167562623**
-**Repository:** `ellmos-ai/doc-services` | **Commit Ref:** HEAD
+**Repository:** `open201miles/doc-services` | **Commit Ref:** HEAD
 
 ### Audit-Befund & Durchgeführte Maßnahmen:
 1. **Visuelle Architektur-Topologie**:
@@ -113,7 +113,7 @@ Agenten und LLMs müssen Dokumente (PDF, DOCX, XLSX, PPTX, Bilder) lesen können
 ## 7. REPOSITORY-HYGIENE, CI-MATRIX-HÄRTUNG & PEP-621-METADATEN (PFAD A)
 
 **Date:** 2026-10-30 | **Status:** SUCCESS | **Frozen per T-20260920-167562623**
-**Repository:** `ellmos-ai/doc-services` | **Commit Ref:** HEAD
+**Repository:** `open201miles/doc-services` | **Commit Ref:** HEAD
 
 ### Audit-Befund & Durchgeführte Maßnahmen:
 1. **Tri-Platform CI-Matrix-Härtung**:

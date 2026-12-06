@@ -2,7 +2,7 @@
 
 **Document Version:** 1.0.0  
 **Audited:** 2026-10-18  
-**Repository:** `ellmos-ai/doc-services`  
+**Repository:** `open201miles/doc-services`  
 **License:** MIT  
 **Zero-Copyleft Guarantee:** 100% Permissive (No AGPL, No GPL, No LGPL)  
 **Security Execution:** `RunAsInvoker` (Unprivileged User Mode)  

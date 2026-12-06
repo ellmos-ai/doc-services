@@ -36,7 +36,7 @@ KORRIGIERT (Arbeitsbaum):
 NUTZERENTSCHEID (2026-09-26): Neuanfang statt History-Rewrite oder Hinnehmen.
   Das bisherige private Repo wurde archiviert (`ellmos-ai/doc-services-history`,
   bleibt privat, nichts geloescht). Aus dem bereinigten Arbeitsbaum entstand
-  `ellmos-ai/doc-services` mit genau EINEM Commit (kein `.git` uebernommen) —
+  `open201miles/doc-services` mit genau EINEM Commit (kein `.git` uebernommen) —
   die alte Historie samt Fund existiert nur noch im archivierten, privaten Repo.
 
 MERGE-REVIEWER-FREIGABE (2026-09-26): Privacy-Check bestanden — genau 1 Commit,

@@ -6,7 +6,7 @@
 - License: MIT
 - Last-checked: 2026-11-08
 - Status: Active development / Production ready
-- Repository: https://github.com/ellmos-ai/doc-services
+- Repository: https://github.com/open201miles/doc-services
 - Organization: https://github.com/ellmos-ai
 - Umbrella: https://github.com/open-bricks
 - Tests: run the verification commands below for the current host and optional backends.
@@ -82,7 +82,7 @@
 ## Installation & Quickstart for LLMs
 
 - Prerequisites: Python >= 3.10 (optional: system `tesseract-ocr` for OCR tier)
-- Install command: `git clone https://github.com/ellmos-ai/doc-services.git && cd doc-services && python -m venv .venv && .venv/bin/pip install -e ".[all]"` (Windows: `.venv\Scripts\pip install -e ".[all]"`)
+- Install command: `git clone https://github.com/open201miles/doc-services.git && cd doc-services && python -m venv .venv && .venv/bin/pip install -e ".[all]"` (Windows: `.venv\Scripts\pip install -e ".[all]"`)
 - Verification command: `python -c "from doc_services import registry; print(registry().lagebericht())"`
 - Minimal example: `from doc_services import extrahieren, darf_weitergegeben_werden; res = extrahieren("sample.pdf", produces="text", lernen=False); ok, verdict = darf_weitergegeben_werden(res.text, ist_text=True)`
 
