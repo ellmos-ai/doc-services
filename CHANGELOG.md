@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added & Fixed — 2026-12-06 (Pfad A — Privacy/Data-Gate, Pytest CWD-Isolation, PEP 639 & CI Hardening)
+- **Privacy & Data-Gate Hardening (`SEC-bach-rescue-tag-2026-11-22`)**:
+  - Untracked `MARKETING-LOG.txt` (`git rm --cached`) and expanded `.gitignore` with Data-Gate and pytest temp patterns (`MARKETING-LOG.txt`, `*MARKETING-LOG*`, `.pytest_temp*`, `*.bachdb*`, `*export*.csv`, `*dump*`, `inbox_config*`, `TO-DECIDE-USER*`, `data/temp/`).
+  - Neutralized host-scoped clone paths in `CONTRIBUTING.md` (`<LOCAL_DEV_REPOS>/doc-services`) so `repo_privacy_gate.py` passes cleanly (`Exit 0`).
+- **Pytest CWD-Isolation (`T-20261114-932985855`)**:
+  - Added root `conftest.py` anchoring default `basetemp` to `config.rootpath / ".pytest_temp"` regardless of caller CWD.
+  - Hardened `[tool.pytest.ini_options]` in `pyproject.toml` with `--strict-markers`, `xfail_strict = true`, and expanded `norecursedirs` (without relative `--basetemp`).
+- **PEP 639 & Packaging Hygiene**:
+  - Raised `[build-system]` `setuptools>=77.0.3` floor for PEP 639 `license`/`license-files` compatibility and added `MANIFEST.in` (version `0.1.1` strictly frozen per `T-20260920-167562623`).
+  - Replaced dead `Marketing Log` URL in `pyproject.toml` and READMEs with `Code of Conduct`.
+- **CI Matrix & Community Governance**:
+  - Hardened `.github/workflows/ci.yml` (`workflow_dispatch`, `git diff --check`, external-CWD pytest zero-leak verification, `pip check`, `pip install --no-deps --no-build-isolation --dry-run .`) and added `[bot]` guard to `.github/workflows/welcome.yml`.
+  - Added bilingual `CODE_OF_CONDUCT.md` and `.github/ISSUE_TEMPLATE/{bug_report,feature_request}.md`.
+  - Updated `README.md`, `README_de.md` (including `macOS Latest` in the Section 17 CI matrix list), `llms.txt`, and `TODO.md` to `2026-12-06` and 92 passing tests.
+- **Contract Tests**:
+  - Updated and expanded `tests/test_repository_hygiene.py` and `tests/test_metadata.py` (`92 passed, 1 skipped`).
+
 ### Added — 2026-11-08 (Pfad B — Discoverability, Terminal Workflow SVG, Mermaid State Machine & Verification Sync)
 - **Interactive Visual Pipeline Asset (`assets/terminal-workflow.svg`)**:
   - Designed high-resolution dark-mode vector SVG asset (880x520) capturing host situation discovery, DOCX XML `tc` cell deduplication (17.8x token savings), and fail-closed privacy screening with secret masking.

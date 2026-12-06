@@ -13,11 +13,11 @@
 | .gitignore | :green_circle: OK | Alle Pflichtmuster (`__pycache__`, `*.pyc`, `.env`, `*.db`, `data/`, etc.) vorhanden |
 | Language & Parity | :green_circle: OK | Englisches `README.md`, zweisprachiges `README_de.md`, 18-Punkte-Navigationsanker |
 | LICENSE & SBOM | :green_circle: OK | MIT-Lizenz, Level 1 SBOM (`THIRD_PARTY_LICENSES.md` & `.txt`), PEP 639 Metadaten |
-| Overall | **PASS (10/10 Gates)** | `final_gate_check.py` 10 PASS, 0 FAIL, 0 WARN; 84+ Pytest-Tests grün |
+| Overall | **PASS (10/10 Gates)** | `final_gate_check.py` 10 PASS, 0 FAIL, 0 WARN; 92+ Pytest-Tests grün |
 
-**Audit-Datum:** 2026-11-08 (Geprüft durch Antigravity / Gemini via `[GITHUBBOT_ONE_REPO_MARKETING_AND_DESIGN]`)<br>
+**Audit-Datum:** 2026-12-06 (Geprüft durch Antigravity / Gemini via `[GITHUBBOT_ONE_REPO_CLEANER]`)<br>
 **Gate-Check-Ergebnis:** 0 (10 PASS, 0 FAIL, 0 WARN — READY FOR PUBLIC RELEASE)<br>
-**Testsuite-Status:** 88 passed, 1 skipped (100% grün auf Windows)
+**Testsuite-Status:** 92 passed, 1 skipped (100% grün auf Windows)
 
 ## Offene Punkte
 

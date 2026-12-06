@@ -92,13 +92,14 @@ def test_pyproject_pep621_metadata_and_20_keywords():
         "Third-Party Licenses (Text)",
         "Plain-Text License",
         "Security Policy",
+        "Code of Conduct",
         "LLM Context Index",
-        "Marketing Log",
         "Parent Organization",
         "Umbrella Ecosystem",
     ]
     for key in required_urls:
         assert key in urls, f"Missing required URL '{key}' in pyproject.toml [project.urls]"
+    assert "Marketing Log" not in urls
 
 
 def test_version_parity_and_frozen_invariant():
@@ -244,7 +245,6 @@ def test_governance_invariants_table():
     llms_content = _read_text("llms.txt")
     licenses_md = _read_text("THIRD_PARTY_LICENSES.md")
     licenses_txt = _read_text("THIRD_PARTY_LICENSES.txt")
-    marketing_content = _read_text("MARKETING-LOG.txt")
 
     invariants = [
         "INV-LOCAL-01", "INV-LOCAL-02", "INV-LOCAL-03", "INV-LOCAL-04", "INV-LOCAL-05",
@@ -256,7 +256,6 @@ def test_governance_invariants_table():
         assert inv in llms_content, f"Missing {inv} in llms.txt"
         assert inv in licenses_md, f"Missing {inv} in THIRD_PARTY_LICENSES.md"
         assert inv in licenses_txt, f"Missing {inv} in THIRD_PARTY_LICENSES.txt"
-        assert inv in marketing_content, f"Missing {inv} in MARKETING-LOG.txt"
 
 
 def test_statutory_disclaimer_521_bgb():
@@ -307,21 +306,28 @@ def test_third_party_licenses_level1_sbom():
         assert "pypdfium2" in content, f"Missing pypdfium2 in {name}"
 
 
-def test_marketing_log_pfad_b_contract():
-    """Verify MARKETING-LOG.txt contains Section 6 Pfad B audit and recommendations."""
-    content = _read_text("MARKETING-LOG.txt")
-    assert "6. MARKETING & DISCOVERABILITY PARITY UPGRADE (PFAD B)" in content
-    assert "Frozen per T-20260920-167562623" in content
-    assert "[REC-20261018-01]" in content
-    assert "[REC-20261018-02]" in content
-    assert "[REC-20261018-03]" in content
+def test_readme_ci_matrix_lists_all_three_platforms():
+    """Verify README.md and README_de.md list Ubuntu, Windows, and macOS matching ci.yml."""
+    en_content = _read_text("README.md")
+    de_content = _read_text("README_de.md")
+    for content, name in [(en_content, "README.md"), (de_content, "README_de.md")]:
+        assert "Ubuntu Latest, Windows Latest, macOS Latest" in content, (
+            f"CI matrix OS list in {name} must match tri-platform ci.yml"
+        )
+        assert "MARKETING-LOG.txt" not in content, f"Dead MARKETING-LOG.txt link in {name}"
+
+
+def test_contributing_has_no_host_scoped_paths():
+    """Verify CONTRIBUTING.md avoids host-scoped local clone paths."""
+    content = _read_text("CONTRIBUTING.md")
+    assert "_Local_DEV" not in content, "Host-scoped _Local_DEV path must not appear in CONTRIBUTING.md"
 
 
 def test_llms_txt_version_and_recency():
     """Verify llms.txt reflects v0.1.1, current check stamp, and green test baseline."""
     content = _read_text("llms.txt")
     assert "Version: 0.1.1" in content
-    assert bool(re.search(r"Last-checked:\s*2026-(?:10-30|11-08)", content))
+    assert bool(re.search(r"Last-checked:\s*2026-(?:10-30|11-08|12-06)", content))
     assert "INV-LOCAL-01" in content
     assert "Four-View Architectural Topology" in content
 

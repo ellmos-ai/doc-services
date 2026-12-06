@@ -7,6 +7,8 @@ __pycache__/
 # Testing, coverage and linting caches
 .pytest_cache/
 .pytest_temp/
+.pytest_temp*/
+.pytest_tmp/
 .pytest_tmp*/
 .ruff_cache/
 .mypy_cache/
@@ -39,12 +41,20 @@ env/
 *.db-shm
 *.sqlite
 *.sqlite3
+*.bachdb*
+*export*.csv
+*dump*
+inbox_config*
+TO-DECIDE-USER*
+MARKETING-LOG.txt
+*MARKETING-LOG*
 .env
 .env.*
 .env.local
 *.local.json
 config.local.*
 data/
+data/temp/
 
 # Secret and credential protection
 *.pem

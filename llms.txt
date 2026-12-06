@@ -4,7 +4,7 @@
 ## Metadata
 - Version: 0.1.1 (Frozen per T-20260920-167562623)
 - License: MIT
-- Last-checked: 2026-11-08
+- Last-checked: 2026-12-06
 - Status: Active development / Production ready
 - Repository: https://github.com/ellmos-ai/doc-services
 - Organization: https://github.com/ellmos-ai
@@ -91,4 +91,5 @@
 - `python -m pytest -ra -v`: Run full contract and unit test suite.
 - `python -m ruff check .`: Lint python source files.
 - `python -m compileall -q doc_services tests docs`: Validate python syntax.
+- `python -m pip install --no-deps --no-build-isolation --dry-run .`: Validate PEP 639 packaging metadata.
 - `git diff --check`: Verify clean git status and whitespace.
